@@ -19,16 +19,15 @@ The APDR course focused on developing strong programming and problem-solving ski
 
 The coursework consists of multiple graded GitHub Classroom repositories.
 
-| Exercise | Topic | Repository |
-|----------|-------|------------|
+## | Exercise | Topic | Repository |
 
-| Exercise 00 | Programming Foundations | To be linked |
-| Exercise 01 | Data Representation | To be linked |
-| Exercise 02 | Programming Fundamentals | To be linked |
-| Exercise 03 | Object-Oriented Programming | To be linked |
-| Exercise 04 | Searching & Sorting Algorithms | To be linked |
-| Exercise 05 | Data Structures | To be linked |
-| Exercise 06 | Graph Algorithms | To be linked |
+| Exercise 00 | Programming Foundations | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-00-foundations-sarathksabu94) |
+| Exercise 01 | Data Representation | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-01-data-representation-sarathksabu94) |
+| Exercise 02 | Programming Fundamentals | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-02-programming-fundamentels-sarathksabu94) |
+| Exercise 03 | Object-Oriented Programming | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-03-oops-sarathksabu94) |
+| Exercise 04 | Searching & Sorting Algorithms | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-04-searching-sorting-sarathksabu94) |
+| Exercise 05 | Data Structures | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-05-data-structures-sarathksabu94) |
+| Exercise 06 | Graph Algorithms | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-06-graph-algorithms-sarathksabu94) |
 
 ## Skills Demonstrated
 
