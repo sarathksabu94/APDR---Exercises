@@ -19,7 +19,8 @@ The APDR course focused on developing strong programming and problem-solving ski
 
 The coursework consists of multiple graded GitHub Classroom repositories.
 
-## | Exercise | Topic | Repository |
+| Exercise | Topic | Repository |
+| -------- | ----- | ---------- |
 
 | Exercise 00 | Programming Foundations | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-00-foundations-sarathksabu94) |
 | Exercise 01 | Data Representation | [View Repository](https://github.com/friedrich-alexander-universitat/exercise-01-data-representation-sarathksabu94) |
