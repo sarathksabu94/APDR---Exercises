@@ -38,3 +38,7 @@ The coursework consists of multiple graded GitHub Classroom repositories.
 - Problem Solving
 - Git
 - GitHub
+
+## Notes
+
+These exercises were completed as graded coursework during my M.Sc. studies. Each repository contains the implementation submitted for the corresponding assignment.
